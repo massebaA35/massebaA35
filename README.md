@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi there 👋 I'm Masseba Merin!
 
-<!--
-**massebaA35/massebaA35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 AI & Data Science Student
+💻 Interested in Artificial Intelligence, Machine Learning, and Technology.
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on AI and ML projects.
+- 🌱 I'm learning Python, Machine Learning, and Full Stack Development.
+- 👯 I'm looking to collaborate on interesting tech projects.
+- 🤔 I'm always excited to explore new technologies.
+- 💬 Ask me about Python, AI, and Machine Learning.
+- 📫 Connect with me on "LinkedIn" (https://www.linkedin.com/in/masseba-merin-mathew-261573328/)
+- 🎨 Fun fact: I love music, movies, gaming, drawing, and travelling!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
